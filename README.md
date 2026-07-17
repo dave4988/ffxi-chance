@@ -33,7 +33,7 @@ If the roll fails, nothing happens — no chat output, no error. That's the poin
 A Last Resort macro that only occasionally comments:
 
 ```
-/ja "Last Resort" <t>
+/ja "Last Resort" <me>
 /chance 5 /p Cut my life into pieces, this is my {Last Resort}!
 ```
 
